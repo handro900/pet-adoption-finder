@@ -1,0 +1,191 @@
+[
+  {
+    "id": "d1",
+    "name": "Rocky",
+    "species": "Dog",
+    "age": "3 years",
+    "description": "Trail buddy who loves hikes and belly rubs.",
+    "imageUrl": "https://images.unsplash.com/photo-1543466835-00a7907e9de1?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "d2",
+    "name": "Bella",
+    "species": "Dog",
+    "age": "2 years",
+    "description": "Sweet cuddle monster, great with kids.",
+    "imageUrl": "https://images.unsplash.com/photo-1507149833265-60c372daea22?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "d3",
+    "name": "Max",
+    "species": "Dog",
+    "age": "1 year",
+    "description": "Puppy energy, toy destroyer, pro napper.",
+    "imageUrl": "https://images.unsplash.com/photo-1568572933382-74d440642117?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "d4",
+    "name": "Duke",
+    "species": "Dog",
+    "age": "5 years",
+    "description": "Calm, house-trained, loves car rides.",
+    "imageUrl": "https://images.unsplash.com/photo-1552053831-71594a27632d?q=80&w=1200&auto=format&fit=crop",
+    "status": "adopted"
+  },
+  {
+    "id": "d5",
+    "name": "Zoe",
+    "species": "Dog",
+    "age": "10 months",
+    "description": "Smart and food-motivated; quick learner!",
+    "imageUrl": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "d6",
+    "name": "Buddy",
+    "species": "Dog",
+    "age": "4 years",
+    "description": "Laid-back couch companion with a big heart.",
+    "imageUrl": "https://images.unsplash.com/photo-1517849845537-4d257902454a?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "c1",
+    "name": "Luna",
+    "species": "Cat",
+    "age": "2 years",
+    "description": "Playful sunbeam chaser and gentle biscuit maker.",
+    "imageUrl": "https://images.unsplash.com/photo-1595433562696-4c9ef1b4a3ab?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "c2",
+    "name": "Milo",
+    "species": "Cat",
+    "age": "1 year",
+    "description": "Curious explorer; laser pointer enthusiast.",
+    "imageUrl": "https://images.unsplash.com/photo-1596854307943-279e29c90c14?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "c3",
+    "name": "Nala",
+    "species": "Cat",
+    "age": "3 years",
+    "description": "Elegant lap cat with a soft purr engine.",
+    "imageUrl": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "c4",
+    "name": "Simba",
+    "species": "Cat",
+    "age": "6 months",
+    "description": "Tiny but mighty\u2014parkour champion.",
+    "imageUrl": "https://images.unsplash.com/photo-1494256997604-768d1f608cac?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "c5",
+    "name": "Cleo",
+    "species": "Cat",
+    "age": "4 years",
+    "description": "Loves windowsills and quiet afternoons.",
+    "imageUrl": "https://images.unsplash.com/photo-1511044568932-338cba0ad803?q=80&w=1200&auto=format&fit=crop",
+    "status": "adopted"
+  },
+  {
+    "id": "r1",
+    "name": "Clover",
+    "species": "Rabbit",
+    "age": "1 year",
+    "description": "Cuddly and calm; enjoys gentle brushings.",
+    "imageUrl": "https://images.unsplash.com/photo-1548767797-d8b934c33d4f?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "r2",
+    "name": "Thumper",
+    "species": "Rabbit",
+    "age": "2 years",
+    "description": "Hops for treats and loves cardboard castles.",
+    "imageUrl": "https://images.unsplash.com/photo-1501707305551-9b2adda5e527?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "r3",
+    "name": "Hazel",
+    "species": "Rabbit",
+    "age": "8 months",
+    "description": "Shy at first, then a total cuddle bug.",
+    "imageUrl": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "r4",
+    "name": "Maple",
+    "species": "Rabbit",
+    "age": "3 years",
+    "description": "Chill, litter trained, houseplant critic.",
+    "imageUrl": "https://images.unsplash.com/photo-1518791950626-9fef1b1b2e69?q=80&w=1200&auto=format&fit=crop",
+    "status": "adopted"
+  },
+  {
+    "id": "d7",
+    "name": "Shadow",
+    "species": "Dog",
+    "age": "2 years",
+    "description": "Velcro dog; follows you like a shadow.",
+    "imageUrl": "https://images.unsplash.com/photo-1542060748-10c28b62716a?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "c6",
+    "name": "Pepper",
+    "species": "Cat",
+    "age": "5 years",
+    "description": "Sophisticated foodie, prefers tuna p\u00e2t\u00e9.",
+    "imageUrl": "https://images.unsplash.com/photo-1519052537078-e6302a4968d4?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "r5",
+    "name": "BunBun",
+    "species": "Rabbit",
+    "age": "1.5 years",
+    "description": "Zoomies at dawn; naps by noon.",
+    "imageUrl": "https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "d8",
+    "name": "Koda",
+    "species": "Dog",
+    "age": "7 months",
+    "description": "Goofy pupper; fetch professional.",
+    "imageUrl": "https://images.unsplash.com/photo-1548191265-cc70d3d45ba1?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "c7",
+    "name": "Mochi",
+    "species": "Cat",
+    "age": "2 years",
+    "description": "Soft as mochi; sweet as syrup.",
+    "imageUrl": "https://images.unsplash.com/photo-1450778869180-41d0601e046e?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  },
+  {
+    "id": "r6",
+    "name": "Pip",
+    "species": "Rabbit",
+    "age": "10 months",
+    "description": "Tiny nose boops; big personality.",
+    "imageUrl": "https://images.unsplash.com/photo-1508672019048-805c876b67e2?q=80&w=1200&auto=format&fit=crop",
+    "status": "available"
+  }
+]

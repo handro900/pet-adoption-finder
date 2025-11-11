@@ -1,0 +1,58 @@
+/* Colorful, mobile-first styles */
+:root {
+  --pad: 1rem;
+  --brand1: #6a5acd;   /* slate blue */
+  --brand2: #00b894;   /* teal-ish green */
+  --brand3: #ff7675;   /* coral pink */
+  --brand4: #fdcb6e;   /* warm yellow */
+  --brand5: #0984e3;   /* bright blue */
+}
+
+body {
+  background: linear-gradient(180deg, #f8f9ff 0%, #ffffff 40%, #fff9f0 100%);
+  min-height: 100vh;
+}
+
+.navbar {
+  background: linear-gradient(90deg, var(--brand1), var(--brand5)) !important;
+}
+.navbar .navbar-brand, .navbar .nav-link, .navbar .btn {
+  color: #fff !important;
+}
+.navbar .btn.btn-primary {
+  background: var(--brand3);
+  border: none;
+}
+
+header.py-4 {
+  background: linear-gradient(90deg, #fff9f0, #f0fff8);
+}
+
+.card {
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.07);
+  border: none;
+}
+.card img { object-fit: cover; height: 180px; }
+@media (min-width: 992px) {
+  .card img { height: 220px; }
+}
+
+.badge.text-bg-dog { background: var(--brand2); }
+.badge.text-bg-cat { background: var(--brand3); }
+.badge.text-bg-rabbit { background: var(--brand4); color: #333; }
+
+.btn-primary {
+  background: linear-gradient(90deg, var(--brand2), var(--brand5));
+  border: none;
+  border-radius: 12px;
+}
+.btn-primary:hover { filter: brightness(0.95); }
+
+.form-control, .form-select {
+  border-radius: 12px;
+}
+
+footer {
+  background: #fafbff;
+}
